@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+logs/
+plugins/
+*.DS_Store
+.idea/
+.vscode/
+airflow.db
+airflow.cfg
+standalone_admin_password.txt
